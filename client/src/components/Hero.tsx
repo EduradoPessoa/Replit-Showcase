@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Code } from "lucide-react";
 import heroBg from "@assets/generated_images/abstract_dark_tech_background_with_geometric_glass_shapes.png";
+import profileImg from "@assets/edu_1765820556180.png";
 
 export function Hero() {
   return (
@@ -21,6 +22,15 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
+          <div className="mb-8 relative w-40 h-40 mx-auto">
+            <div className="absolute inset-0 bg-gradient-to-r from-primary to-purple-500 rounded-full blur-xl opacity-50 animate-pulse" />
+            <img 
+              src={profileImg} 
+              alt="Profile" 
+              className="relative w-full h-full object-cover rounded-full border-4 border-white/10 shadow-2xl grayscale hover:grayscale-0 transition-all duration-500"
+            />
+          </div>
+
           <div className="inline-flex items-center gap-2 px-3 py-1 mb-8 text-xs font-medium uppercase tracking-widest text-primary border border-primary/20 rounded-full bg-primary/10 backdrop-blur-sm">
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
