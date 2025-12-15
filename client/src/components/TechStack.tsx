@@ -6,8 +6,8 @@ export function TechStack() {
     <section className="py-20 border-y border-white/5 bg-white/[0.02]">
       <div className="container px-6 mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold font-display text-white mb-4">Technologies & Skills</h2>
-          <p className="text-gray-400">The tools I use to bring ideas to life</p>
+          <h2 className="text-3xl font-bold font-display text-white mb-4">Tecnologias & Skills</h2>
+          <p className="text-gray-400">As ferramentas que uso para dar vida às ideias</p>
         </div>
         
         <div className="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto">

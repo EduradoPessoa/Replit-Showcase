@@ -18,7 +18,7 @@ export function ReplEmbed({ replUrl, title }: ReplEmbedProps) {
       <DialogTrigger asChild>
         <Button variant="outline" size="sm" className="gap-2 bg-transparent border-primary/20 hover:bg-primary/10 hover:text-primary transition-colors">
           <Code2 className="w-4 h-4" />
-          Quick View
+          Visualização Rápida
         </Button>
       </DialogTrigger>
       <DialogContent className="max-w-4xl w-[90vw] h-[80vh] bg-[#0e1525] border-white/10 p-0 overflow-hidden">
@@ -30,7 +30,7 @@ export function ReplEmbed({ replUrl, title }: ReplEmbedProps) {
             rel="noopener noreferrer"
             className="text-xs text-gray-400 hover:text-white flex items-center gap-1 mr-8"
           >
-            Open in Replit <Maximize2 className="w-3 h-3" />
+            Abrir no Replit <Maximize2 className="w-3 h-3" />
           </a>
         </DialogHeader>
         <div className="w-full h-full bg-black">

@@ -68,10 +68,10 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
         
         <CardFooter className="flex justify-between border-t border-border/50 pt-4 mt-2 shrink-0">
           <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-white flex items-center gap-2 transition-colors">
-            <Github className="w-4 h-4" /> Code
+            <Github className="w-4 h-4" /> Código
           </a>
           <a href={project.demoUrl} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-primary hover:text-primary/80 flex items-center gap-2 transition-colors">
-            Live Demo <ExternalLink className="w-4 h-4" />
+            Demo ao Vivo <ExternalLink className="w-4 h-4" />
           </a>
         </CardFooter>
       </Card>

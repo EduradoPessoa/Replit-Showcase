@@ -11,8 +11,8 @@ export function Contact() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     toast({
-      title: "Message Sent",
-      description: "Thanks for reaching out! I'll get back to you soon.",
+      title: "Mensagem Enviada",
+      description: "Obrigado pelo contato! Responderei em breve.",
     });
   };
 
@@ -21,10 +21,10 @@ export function Contact() {
       <div className="container px-6 mx-auto relative z-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div>
-            <h2 className="text-4xl font-bold font-display text-white mb-6">Let's Work Together</h2>
+            <h2 className="text-4xl font-bold font-display text-white mb-6">Vamos Trabalhar Juntos</h2>
             <p className="text-lg text-gray-400 mb-8">
-              Have a project in mind? Looking for a developer to join your team? 
-              I'm currently available for freelance projects and full-time opportunities.
+              Tem um projeto em mente? Procurando um desenvolvedor para sua equipe?
+              Estou disponível para projetos freelance e oportunidades full-time.
             </p>
             
             <div className="space-y-6">
@@ -33,8 +33,8 @@ export function Contact() {
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-sm text-gray-500">Email Me</p>
-                  <p className="font-medium">hello@example.com</p>
+                  <p className="text-sm text-gray-500">Me envie um email</p>
+                  <p className="font-medium">ola@exemplo.com</p>
                 </div>
               </div>
               
@@ -43,8 +43,8 @@ export function Contact() {
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-sm text-gray-500">Location</p>
-                  <p className="font-medium">San Francisco, CA (Remote)</p>
+                  <p className="text-sm text-gray-500">Localização</p>
+                  <p className="font-medium">São Paulo, SP (Remoto)</p>
                 </div>
               </div>
             </div>
@@ -59,24 +59,24 @@ export function Contact() {
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
-                  <label className="text-sm font-medium text-gray-400">Name</label>
-                  <Input placeholder="John Doe" className="bg-background/50 border-white/10 text-white" />
+                  <label className="text-sm font-medium text-gray-400">Nome</label>
+                  <Input placeholder="Seu Nome" className="bg-background/50 border-white/10 text-white" />
                 </div>
                 <div className="space-y-2">
                   <label className="text-sm font-medium text-gray-400">Email</label>
-                  <Input placeholder="john@example.com" type="email" className="bg-background/50 border-white/10 text-white" />
+                  <Input placeholder="seu@email.com" type="email" className="bg-background/50 border-white/10 text-white" />
                 </div>
               </div>
               <div className="space-y-2">
-                <label className="text-sm font-medium text-gray-400">Subject</label>
-                <Input placeholder="Project Inquiry" className="bg-background/50 border-white/10 text-white" />
+                <label className="text-sm font-medium text-gray-400">Assunto</label>
+                <Input placeholder="Sobre o projeto..." className="bg-background/50 border-white/10 text-white" />
               </div>
               <div className="space-y-2">
-                <label className="text-sm font-medium text-gray-400">Message</label>
-                <Textarea placeholder="Tell me about your project..." className="min-h-[150px] bg-background/50 border-white/10 text-white" />
+                <label className="text-sm font-medium text-gray-400">Mensagem</label>
+                <Textarea placeholder="Me conte sobre sua ideia..." className="min-h-[150px] bg-background/50 border-white/10 text-white" />
               </div>
               <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-bold">
-                Send Message
+                Enviar Mensagem
               </Button>
             </form>
           </motion.div>

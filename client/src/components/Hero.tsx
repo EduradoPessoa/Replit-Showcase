@@ -26,17 +26,17 @@ export function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
             </span>
-            Available for Hire
+            Disponível para contratação
           </div>
           
           <h1 className="max-w-4xl mx-auto mb-6 text-5xl font-bold tracking-tighter text-white md:text-7xl font-display">
-            Building the <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-500">Digital Future</span>
-            <br /> One App at a Time.
+            Construindo o <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-500">Futuro Digital</span>
+            <br /> Um App por vez.
           </h1>
           
           <p className="max-w-2xl mx-auto mb-10 text-lg text-gray-400 md:text-xl">
-            I am a Full Stack Developer specializing in high-performance web applications. 
-            I transform complex problems into elegant, scalable solutions using modern technologies.
+            Sou um Desenvolvedor Full Stack especializado em aplicações web de alta performance. 
+            Transformo problemas complexos em soluções elegantes e escaláveis usando tecnologias modernas.
           </p>
 
           <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
@@ -44,14 +44,14 @@ export function Hero() {
               href="#work"
               className="inline-flex items-center gap-2 px-8 py-4 text-base font-bold text-background bg-white rounded-full hover:bg-gray-200 transition-all hover:scale-105"
             >
-              View My Work
+              Ver meus trabalhos
               <ArrowRight className="w-4 h-4" />
             </a>
             <a 
               href="#contact"
               className="inline-flex items-center gap-2 px-8 py-4 text-base font-bold text-white border border-white/20 rounded-full hover:bg-white/10 transition-all backdrop-blur-sm"
             >
-              Contact Me
+              Entre em contato
             </a>
           </div>
         </motion.div>

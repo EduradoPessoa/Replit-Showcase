@@ -18,9 +18,9 @@ export function Navbar() {
       </div>
 
       <div className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-400">
-        <a href="#work" className="hover:text-white transition-colors">Work</a>
-        <a href="#about" className="hover:text-white transition-colors">About</a>
-        <a href="#contact" className="hover:text-white transition-colors">Contact</a>
+        <a href="#work" className="hover:text-white transition-colors">Projetos</a>
+        <a href="#about" className="hover:text-white transition-colors">Sobre</a>
+        <a href="#contact" className="hover:text-white transition-colors">Contato</a>
       </div>
 
       <div className="flex items-center gap-4">

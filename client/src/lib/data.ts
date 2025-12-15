@@ -25,7 +25,7 @@ export const projects: Project[] = [
   {
     id: 1,
     title: "Nexus Dashboard",
-    description: "A real-time analytics dashboard for IoT devices, featuring live data visualization, device management, and alert systems.",
+    description: "Um dashboard de análise em tempo real para dispositivos IoT, com visualização de dados ao vivo e alertas.",
     tags: ["React", "TypeScript", "Recharts", "WebSocket"],
     image: "project1", 
     demoUrl: "#", // REPLACE WITH: https://your-project.replit.app
@@ -34,7 +34,7 @@ export const projects: Project[] = [
   {
     id: 2,
     title: "Flow State Task Manager",
-    description: "A productivity application designed for deep work, incorporating Pomodoro timers and Kanban boards with a distraction-free UI.",
+    description: "Uma aplicação de produtividade projetada para foco profundo, incorporando Pomodoro e Kanban com UI livre de distrações.",
     tags: ["React", "Zustand", "Framer Motion", "Tailwind"],
     image: "project2", 
     demoUrl: "#",
@@ -43,7 +43,7 @@ export const projects: Project[] = [
   {
     id: 3,
     title: "CryptoVault",
-    description: "Secure decentralized wallet interface for managing digital assets, featuring transaction history and real-time market data.",
+    description: "Interface de carteira descentralizada segura para gestão de ativos digitais, com histórico de transações e dados de mercado.",
     tags: ["Web3.js", "React", "Tailwind", "Vite"],
     image: "project3", 
     demoUrl: "#",
@@ -52,7 +52,7 @@ export const projects: Project[] = [
   {
     id: 4,
     title: "Echo Chat",
-    description: "End-to-end encrypted messaging platform with support for file sharing, voice messages, and group channels.",
+    description: "Plataforma de mensagens criptografadas de ponta a ponta com suporte para compartilhamento de arquivos e canais de grupo.",
     tags: ["Socket.io", "Express", "React", "Redis"],
     image: "project1", 
     demoUrl: "#",

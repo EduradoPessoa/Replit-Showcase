@@ -16,9 +16,9 @@ export default function Home() {
         <section id="work" className="py-24 container px-6 mx-auto">
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
             <div>
-              <h2 className="text-4xl font-bold font-display text-white mb-4">Featured Projects</h2>
+              <h2 className="text-4xl font-bold font-display text-white mb-4">Projetos em Destaque</h2>
               <p className="text-gray-400 max-w-xl">
-                A selection of my recent work, ranging from complex web applications to experimental interfaces.
+                Uma seleção dos meus trabalhos recentes, variando de aplicações web complexas a interfaces experimentais.
               </p>
             </div>
             <div className="hidden md:block h-[1px] flex-1 bg-white/10 ml-8 mb-2" />
@@ -36,7 +36,7 @@ export default function Home() {
       </main>
 
       <footer className="py-8 text-center text-sm text-gray-600 border-t border-white/5">
-        <p>&copy; {new Date().getFullYear()} Replit Developer. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Desenvolvedor Replit. Todos os direitos reservados.</p>
       </footer>
     </div>
   );
