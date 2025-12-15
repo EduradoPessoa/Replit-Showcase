@@ -3,6 +3,7 @@ import { ExternalLink, Github } from "lucide-react";
 import { Project } from "@/lib/data";
 import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { ReplEmbed } from "@/components/ReplEmbed";
 
 // Import generated images
 // Note: In a real scenario, we'd have specific images. Here we use imports that will be resolved.
@@ -29,14 +30,19 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
       viewport={{ once: true }}
       transition={{ delay: index * 0.1, duration: 0.5 }}
     >
-      <Card className="group overflow-hidden border-border/50 bg-card/50 hover:border-primary/50 transition-colors duration-300">
-        <div className="relative h-48 overflow-hidden">
+      <Card className="group flex flex-col h-full overflow-hidden border-border/50 bg-card/50 hover:border-primary/50 transition-colors duration-300">
+        <div className="relative h-48 overflow-hidden shrink-0">
           <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent z-10 opacity-60" />
           <img 
             src={imageMap[project.image] || img1} 
             alt={project.title}
             className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
           />
+          
+          {/* Overlay Actions */}
+          <div className="absolute bottom-3 right-3 z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+             <ReplEmbed replUrl={project.repoUrl} title={project.title} />
+          </div>
         </div>
         
         <CardHeader>
@@ -47,7 +53,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           </div>
         </CardHeader>
         
-        <CardContent>
+        <CardContent className="flex-grow">
           <p className="text-muted-foreground mb-4 line-clamp-3">
             {project.description}
           </p>
@@ -60,11 +66,11 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           </div>
         </CardContent>
         
-        <CardFooter className="flex justify-between border-t border-border/50 pt-4 mt-2">
-          <a href={project.repoUrl} className="text-sm text-muted-foreground hover:text-white flex items-center gap-2 transition-colors">
+        <CardFooter className="flex justify-between border-t border-border/50 pt-4 mt-2 shrink-0">
+          <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-white flex items-center gap-2 transition-colors">
             <Github className="w-4 h-4" /> Code
           </a>
-          <a href={project.demoUrl} className="text-sm font-medium text-primary hover:text-primary/80 flex items-center gap-2 transition-colors">
+          <a href={project.demoUrl} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-primary hover:text-primary/80 flex items-center gap-2 transition-colors">
             Live Demo <ExternalLink className="w-4 h-4" />
           </a>
         </CardFooter>
